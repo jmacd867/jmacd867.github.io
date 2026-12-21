@@ -11,12 +11,12 @@ function Home() {
           Hey! My name is{' '}
           <span className="text-7xl text-swash-5 block">Jimmy</span>{' '}
         </p>
-        <h2 className="text-[4rem] font-normal">I'm a student</h2>
+        <h2 className="text-[4rem] font-normal">I'm an AI researcher</h2>
         <p className="text-base/6">
           I am currently attending Saint Louis University in St. Louis, Missouri
         </p>
         <p className="text-base/6">
-          Currently, I'm learning Software Engineering, Algorithms, and Computing Priniciples
+          Currently, I'm taking Parallel Computing
         </p>
         <p></p>
       </section>

@@ -13,10 +13,10 @@ export interface ProjectData {
   id: string
   title: string
   description: string
-  tags: string[] 
-  githubURL: string
-  imageURL: string 
-  date: string 
+  tags: string[]
+  githubURL?: string
+  imageURL?: string
+  date: string
   hasAward?: boolean
   awardTitle?: string
   awardURL?: string

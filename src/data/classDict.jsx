@@ -118,7 +118,7 @@ export const classesData = [
     description:
       'Use React skills to build feature-rich, native mobile apps for iOS and Android using React Native and Expo. Learn to create UI components like custom buttons and scrollable lists, implement navigation between screens, and persist data using AsyncStorage. Apply your skills by building practical projects such as a shopping list app and a recurring reminder system with push notifications!',
     tags: ['Bootcamp', 'React'],
-    githubURL: 'https://github.com/1Bananas1/taskly',
+    githubURL: 'https://github.com/jmacd867/taskly',
   },
   {
     id: 'database-systems',
@@ -213,6 +213,27 @@ export const classesData = [
       'Computer Science',
       'Concurrency Network Programming',
     ],
+  },
+  {
+    id: 'capstone-1',
+    school: 'Saint Louis University',
+    classTakenName: 'Capstone 1 (Pilot Data Sync)',
+    bgColor: '#003DA5',
+    date: 'Fall 2026',
+    description:
+      'First half of the senior capstone, done on PilotDataSynchronization, an open-source research platform that syncs X-Plane flight simulators with the iMotions biometrics platform for a pilot-performance study. I defined the telemetry data contract and verified and documented the ML pipeline.',
+    tags: ['Software Engineering', 'Capstone', 'Open Source', 'Data Pipelines'],
+    githubURL: 'https://github.com/oss-slu/PilotDataSynchronization',
+  },
+  {
+    id: 'parallel-computing',
+    school: 'Saint Louis University',
+    classTakenName: 'Parallel Computing',
+    bgColor: '#003DA5',
+    date: 'Current',
+    description:
+      'Design and analysis of programs that run on many processors at once, covering parallel architectures, shared-memory and distributed-memory programming, synchronization, and measuring speedup and scalability.',
+    tags: ['Parallel Computing', 'Systems Programming', 'Computer Science'],
   },
 
   // {
